@@ -1,0 +1,30 @@
+{
+  "app": {
+    "brand": "Econocable – TV Maze",
+    "title": "Tienda de Episodios",
+    "subtitle": "Explora episodios de TV Maze con detalles, calificaciones y enlaces oficiales.",
+    "language": "Idioma"
+  },
+  "episode": {
+    "id": "ID",
+    "name": "Nombre",
+    "season": "Temporada",
+    "number": "Número",
+    "summary": "Resumen",
+    "url": "URL",
+    "ratingAverage": "Calificación promedio",
+    "image": "Imagen del episodio",
+    "moreInformation": "Más información",
+    "shareInformation": "Compartir información",
+    "copied": "URL del episodio copiada al portapapeles"
+  },
+  "footer": {
+    "copyright": "Copyright © 2026 Movistar TV Maze. Todos los derechos reservados.",
+    "developedBy": "Desarrollado por"
+  },
+  "states": {
+    "loading": "Cargando episodios...",
+    "error": "No se pudieron cargar los episodios. Inténtalo nuevamente más tarde.",
+    "empty": "No se encontraron episodios."
+  }
+}
